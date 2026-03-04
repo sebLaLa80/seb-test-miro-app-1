@@ -19,6 +19,7 @@ const allHtmlEntries = fs
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/seb-test-miro-app-1/',
   build: {
     rollupOptions: {
       input: allHtmlEntries,

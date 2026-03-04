@@ -5,7 +5,7 @@ import '../src/assets/style.css';
 
 async function addSticky() {
   const stickyNote = await miro.board.createStickyNote({
-    content: 'Hello, World!',
+    content: 'Salut petit bonhomme léo 2!',
   });
 
   await miro.board.viewport.zoomTo(stickyNote);
@@ -23,7 +23,7 @@ const App: React.FC = () => {
       </div>
       <div className="cs1 ce12">
         <h1>Congratulations!</h1>
-        <p>You've just created your first Miro app!</p>
+        <p>You've just created your first Miro app! eheh</p>
         <p>
           To explore more and build your own app, see the Miro Developer
           Platform documentation.
